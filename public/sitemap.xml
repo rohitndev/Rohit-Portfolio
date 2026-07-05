@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://rohitn.dev/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rohitn.dev/capstone/autonomous-beehives</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rohitn.dev/projects/agentic-customer-churn-intelligence</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/multi-touch-attribution-shapley</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/real-time-customer-360-cdc</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/production-data-mesh-federated</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/predictive-maintenance-temporal-fusion</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/organizational-intelligence-attrition</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/multi-signal-demand-forecasting</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/multimodal-manufacturing-quality</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/industrial-iot-lakehouse-oee</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/healthcare-claims-anomaly</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/graph-fraud-detection-1m-tps</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/autonomous-esg-graphrag</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/log-intelligence-incident-response</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/executive-revenue-intelligence</loc><priority>0.8</priority></url>
+  <url><loc>https://rohitn.dev/projects/legal-contract-intelligence-kg</loc><priority>0.8</priority></url>
+</urlset>

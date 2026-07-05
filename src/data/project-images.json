@@ -1,0 +1,1197 @@
+{
+  "agentic-customer-churn-intelligence": [
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/01-architecture.png",
+      "alt": "Platform Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/02-high-level-data-flow.jpeg",
+      "alt": "High Level Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/03-xgboost.jpeg",
+      "alt": "XGBoost",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/04-pytorch-lstm.jpeg",
+      "alt": "PyTorch LSTM",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/05-agentic-ai-pipeline.jpeg",
+      "alt": "Agentic AI Pipeline",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/06-step1-ingestion.png",
+      "alt": "Step 1 — Data Ingestion & Validation",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/07-step2-features.png",
+      "alt": "Step 2 — Feature Engineering",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/08-step3-training.png",
+      "alt": "Step 3 — Train Models",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/09-step4-prediction.png",
+      "alt": "Step 4 — Test Single Prediction",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/10-step5-agent.png",
+      "alt": "Step 5 — Run Retention Agent",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/11-step6-drift.png",
+      "alt": "Step 6 — Data Drift Report",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/12-swagger-ui.jpeg",
+      "alt": "FastAPI Swagger UI",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/13-churn-distribution.jpeg",
+      "alt": "Churn Class Distribution",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/14-roc-curve.jpeg",
+      "alt": "ROC Curve",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/15-confusion-matrix.jpeg",
+      "alt": "Confusion Matrix",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/16-shap-summary.jpeg",
+      "alt": "SHAP Summary Plot",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/17-mlflow-ui.jpeg",
+      "alt": "MLflow Experiment UI",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/18-cicd-ci.jpeg",
+      "alt": "GitHub Actions CI",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/agentic-customer-churn-intelligence/19-grafana-dashboard.jpeg",
+      "alt": "Grafana Dashboard",
+      "kind": "output"
+    }
+  ],
+  "multi-touch-attribution-shapley": [
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/01-project-overview.jpeg",
+      "alt": "End-to-end Platform Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/02-setup-env-overview.jpeg",
+      "alt": "Setting Env Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/03-terminal-pipeline-run.jpeg",
+      "alt": "Terminal Pipeline Run",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/04-cloud-auth-overview.jpeg",
+      "alt": "Cloud Auth Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/05-data-flow.jpeg",
+      "alt": "GA4 to BigQuery Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/06-dbt-lineage.jpeg",
+      "alt": "dbt Lineage",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/07-attribution-methodology.jpeg",
+      "alt": "Attribution Methodology",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/08-shapley-game-theory.jpeg",
+      "alt": "Shapley Game Theory",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/09-markov-chain.jpeg",
+      "alt": "Markov Chain",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/10-markov-transition-heatmap.jpeg",
+      "alt": "Markov Transition Heatmap",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/11-model-comparison.jpeg",
+      "alt": "Model Comparison",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/12-shapley-vs-lastclick.jpeg",
+      "alt": "Shapley vs Last-Click",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/13-optimization-loop.jpeg",
+      "alt": "Budget Optimisation and Agent Loop",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/14-budget-reallocation.jpeg",
+      "alt": "Budget Reallocation",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/15-roas-uplift.jpeg",
+      "alt": "ROAS Uplift",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/16-streamlit-simulator.jpeg",
+      "alt": "Streamlit Simulator",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/17-agent-audit-log.jpeg",
+      "alt": "Agent Audit Log",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/18-cicd-workflow.jpeg",
+      "alt": "CICD and Monitoring",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/19-monitoring-architecture.jpeg",
+      "alt": "Monitoring Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/20-journey-sankey.jpeg",
+      "alt": "Customer Journey Sankey",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-touch-attribution-shapley/21-looker-studio-dashboard.jpeg",
+      "alt": "Looker Studio Dashboard",
+      "kind": "output"
+    }
+  ],
+  "real-time-customer-360-cdc": [
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/01-project-overview.jpeg",
+      "alt": "End-to-end Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/02-business-problem.jpeg",
+      "alt": "Business Problem",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/03-architecture-diagram.jpeg",
+      "alt": "Architecture Diagram",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/04-pipeline-stages.jpeg",
+      "alt": "Pipeline Stages",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/05-cdc-capture.jpeg",
+      "alt": "CDC Capture",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/06-stream-bronze.jpeg",
+      "alt": "Stream to Bronze",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/07-medallion-architecture.jpeg",
+      "alt": "Medallion Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/08-identity-resolution.jpeg",
+      "alt": "Identity Resolution",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/09-customer-360-mart.jpeg",
+      "alt": "Customer 360 Mart",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/10-monitoring-dashboard.jpeg",
+      "alt": "Monitoring Dashboard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/real-time-customer-360-cdc/11-tech-stack-mapping.jpeg",
+      "alt": "Tech Stack Mapping",
+      "kind": "output"
+    }
+  ],
+  "production-data-mesh-federated": [
+    {
+      "src": "/assets/projects/production-data-mesh-federated/01-project-overview.jpeg",
+      "alt": "Data Mesh Project Overview",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/02-silos-vs-mesh.jpeg",
+      "alt": "Data Silos vs Data Mesh",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/03-terminal-load-data.jpeg",
+      "alt": "Terminal Load Data",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/04-terminal-uvicorn.jpeg",
+      "alt": "Terminal Uvicorn",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/05-swagger-ui.jpeg",
+      "alt": "Swagger UI",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/06-terminal-federated-query.jpeg",
+      "alt": "Terminal Federated Query",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/07-architecture-diagram.jpeg",
+      "alt": "System Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/08-data-flow.jpeg",
+      "alt": "End-to-end Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/09-domain-data-products.jpeg",
+      "alt": "Domain Data Products",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/10-trino-federation.jpeg",
+      "alt": "Cross-Cloud Federation",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/11-datahub-governance.jpeg",
+      "alt": "Catalog, PII and Lineage Governance",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/12-backstage-portal.jpeg",
+      "alt": "Backstage Portal",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/13-quality-sla.jpeg",
+      "alt": "Quality Sla",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/14-monitoring-health.jpeg",
+      "alt": "Mesh Health Monitoring",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/production-data-mesh-federated/15-identity-keycloak.jpeg",
+      "alt": "Identity Keycloak",
+      "kind": "output"
+    }
+  ],
+  "predictive-maintenance-temporal-fusion": [
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/01-project-overview.jpeg",
+      "alt": "Project Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/02-high-level-architecture.jpeg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/03-data-flow.jpeg",
+      "alt": "Sensor Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/04-setup-env-overview.jpeg",
+      "alt": "Setup Env Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/05-terminal-demo.jpeg",
+      "alt": "Terminal Demo",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/06-feature-engineering.jpeg",
+      "alt": "Feature Engineering",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/07-tft-architecture.jpeg",
+      "alt": "TFT Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/08-tft-rul-prediction.jpeg",
+      "alt": "TFT RUL Prediction",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/09-anomaly-architecture.jpeg",
+      "alt": "Anomaly Transformer Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/10-anomaly-detection.jpeg",
+      "alt": "Anomaly Detection",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/11-physics-validation.jpeg",
+      "alt": "Physics Validation",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/12-cmms-agent-workflow.jpeg",
+      "alt": "CMMS Agent Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/13-cmms-work-order.jpeg",
+      "alt": "CMMS Work Order",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/14-api-swagger.jpeg",
+      "alt": "API Swagger",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/15-deployment-overview.jpeg",
+      "alt": "Deployment Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/16-cloud-architecture.jpeg",
+      "alt": "AWS Cloud Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/17-authentication-overview.jpeg",
+      "alt": "Authentication Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/18-wandb-dashboard.jpeg",
+      "alt": "Wandb Dashboard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/19-mlflow-registry.jpeg",
+      "alt": "MLflow Registry",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/20-cicd-workflow.jpeg",
+      "alt": "CI/CD Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/predictive-maintenance-temporal-fusion/21-grafana-dashboard.jpeg",
+      "alt": "Grafana Dashboard",
+      "kind": "output"
+    }
+  ],
+  "organizational-intelligence-attrition": [
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/01-project-overview.jpeg",
+      "alt": "Platform Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/02-authentication-overview.jpeg",
+      "alt": "Cloud Services Authentication",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/03-data-flow.jpeg",
+      "alt": "Data Flow Overview",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/04-privacy-layer.jpeg",
+      "alt": "Privacy Layer",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/05-pipeline-terminal.jpeg",
+      "alt": "Pipeline Terminal",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/06-ona-network.jpeg",
+      "alt": "ONA Network",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/07-powerbi-dashboard.jpeg",
+      "alt": "Power BI HR Dashboard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/08-cox-survival-curve.jpeg",
+      "alt": "Cox Survival Curve",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/09-sentiment-trends.jpeg",
+      "alt": "Sentiment Trends",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/10-bertopic-themes.jpeg",
+      "alt": "BERTopic Themes",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/11-flight-risk-heatmap.jpeg",
+      "alt": "Flight Risk Heatmap",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/12-fairness-audit.jpeg",
+      "alt": "Fairness Audit",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/13-coaching-brief.jpeg",
+      "alt": "Coaching Brief",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/14-mlops-architecture.jpeg",
+      "alt": "MLOps Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/organizational-intelligence-attrition/15-architecture.jpeg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    }
+  ],
+  "multi-signal-demand-forecasting": [
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/01-project-overview.jpeg",
+      "alt": "Project Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/02-architecture.jpeg",
+      "alt": "Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/03-mlflow-ui.jpeg",
+      "alt": "MLflow UI",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/04-api-swagger.jpeg",
+      "alt": "API Swagger",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/05-training-output.jpeg",
+      "alt": "Training Output",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/06-forecast-output.jpeg",
+      "alt": "Forecast Output",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/07-agent-output.jpeg",
+      "alt": "Agent Output",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/08-drift-output.jpeg",
+      "alt": "Drift Output",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multi-signal-demand-forecasting/09-api-response.jpeg",
+      "alt": "API Response",
+      "kind": "output"
+    }
+  ],
+  "multimodal-manufacturing-quality": [
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/01-project-overview.jpg",
+      "alt": "Project Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/02-setup-env-overview.jpg",
+      "alt": "Setup Env Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/03-architecture-diagram.jpg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/04-data-flow.jpg",
+      "alt": "Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/05-tech-stack.jpg",
+      "alt": "Tech Stack",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/06-vision-pipeline.jpg",
+      "alt": "Vision Pipeline",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/07-yolo-detection-example.jpg",
+      "alt": "YOLO Detection Example",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/08-vit-severity.jpg",
+      "alt": "ViT Severity",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/09-gradcam-overlay.jpg",
+      "alt": "Grad-CAM Overlay",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/10-rag-architecture.jpg",
+      "alt": "RAG Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/11-langgraph-agent-flow.jpg",
+      "alt": "LangGraph Agent Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/12-iso-9001-report-example.jpg",
+      "alt": "ISO 9001 Report Example",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/13-active-learning-loop.jpg",
+      "alt": "Active Learning Loop",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/14-fastapi-swagger.jpg",
+      "alt": "Fastapi Swagger",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/15-terminal-inspection-output.jpg",
+      "alt": "Terminal Inspection Output",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/16-mlops-architecture.jpg",
+      "alt": "MLOps Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/17-cicd-workflow.jpg",
+      "alt": "CI/CD Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/multimodal-manufacturing-quality/18-cloud-deployment.jpg",
+      "alt": "Cloud Deployment",
+      "kind": "output"
+    }
+  ],
+  "industrial-iot-lakehouse-oee": [
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/01-project-overview.jpeg",
+      "alt": "Project Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/02-architecture.jpeg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/03-data-flow-medallion.jpeg",
+      "alt": "Medallion Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/04-oee-engine.jpeg",
+      "alt": "Real-Time OEE Engine",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/05-anomaly-detection.jpeg",
+      "alt": "Isolation Forest Anomaly Detection",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/06-pipeline-terminal.jpeg",
+      "alt": "Pipeline Terminal",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/07-api-swagger.jpeg",
+      "alt": "API Swagger",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/08-api-response.jpeg",
+      "alt": "API Response",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/09-tests-terminal.jpeg",
+      "alt": "Tests Terminal",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/industrial-iot-lakehouse-oee/10-kaggle-notebook.jpeg",
+      "alt": "Kaggle Notebook",
+      "kind": "output"
+    }
+  ],
+  "healthcare-claims-anomaly": [
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/01-project-overview.png",
+      "alt": "End-to-end Platform Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/02-setup-env-overview.png",
+      "alt": "Local Environment Setup",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/03-pipeline-terminal-output.png",
+      "alt": "Pipeline Terminal Output",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/04-cloud-architecture.png",
+      "alt": "Cloud Architecture and Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/05-hipaa-anonymization-pipeline.png",
+      "alt": "HIPAA PHI Anonymization Pipeline",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/06-data-pipeline-flow.png",
+      "alt": "Daily Claims Processing Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/07-provider-clusters.png",
+      "alt": "Provider Behavioural Clusters",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/08-fraud-score-distribution.png",
+      "alt": "Fraud Risk Score Distribution",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/09-risk-tier-composition.png",
+      "alt": "Risk Tier Composition",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/10-provider-risk-map.png",
+      "alt": "Provider Risk Map",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/11-scoring-architecture.png",
+      "alt": "Federated Composite Scoring Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/12-mlops-architecture.png",
+      "alt": "MLOps, CI/CD and Monitoring Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/healthcare-claims-anomaly/13-cicd-workflow.png",
+      "alt": "CI/CD Workflow",
+      "kind": "architecture"
+    }
+  ],
+  "graph-fraud-detection-1m-tps": [
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/01-project-overview-png.jpeg",
+      "alt": "Project Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/02-architecture-png.jpeg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/03-data-flow-png.jpeg",
+      "alt": "Data Flow Overview",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/04-pipeline-stages-png.jpeg",
+      "alt": "Pipeline Stages",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/05-run-summary-png.jpeg",
+      "alt": "Run Summary",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/06-streaming-watermark-png.jpeg",
+      "alt": "Streaming Watermarks",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/07-transaction-graph-png.jpeg",
+      "alt": "Transaction Graph",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/08-graph-features-png.jpeg",
+      "alt": "Graph Features",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/09-ring-detection-png.jpeg",
+      "alt": "Fraud Ring Detection",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/10-feature-store-png.jpeg",
+      "alt": "Feature Store",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/11-auc-comparison-png.jpeg",
+      "alt": "AUC Comparison",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/12-shap-importance-png.jpeg",
+      "alt": "Feature Importance",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/13-scoring-decision-png.jpeg",
+      "alt": "Scoring Decisions",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/14-fraud-agent-png.jpeg",
+      "alt": "Fraud Agent",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/15-aws-architecture-png.jpeg",
+      "alt": "AWS Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/graph-fraud-detection-1m-tps/16-grafana-dashboard-png.jpeg",
+      "alt": "Grafana Dashboard",
+      "kind": "output"
+    }
+  ],
+  "autonomous-esg-graphrag": [
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/01-project-overview.jpeg",
+      "alt": "Project Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/02-architecture.jpeg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/03-data-flow.jpeg",
+      "alt": "End-to-end Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/04-tech-stack.jpeg",
+      "alt": "Tech Stack",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/05-aws-integration.jpeg",
+      "alt": "AWS S3 Cloud Data-Lake Integration",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/06-component-workflow.jpeg",
+      "alt": "Component Walkthrough Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/07-ingestion-layer.jpeg",
+      "alt": "Ingestion Layer",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/08-nlp-classifier.jpeg",
+      "alt": "Nlp Classifier",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/09-knowledge-graph.jpeg",
+      "alt": "Knowledge Graph",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/10-risk-propagation.jpeg",
+      "alt": "Supply-Chain Risk Propagation",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/11-graphrag-retrieval.jpeg",
+      "alt": "GraphRAG Multi-hop Retrieval",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/12-narrative-generation.jpeg",
+      "alt": "Narrative Generation",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/13-sfdr-classification.jpeg",
+      "alt": "SFDR Compliance Classification",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/14-pipeline-output.jpeg",
+      "alt": "Pipeline Output",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/15-portfolio-scoreboard.jpeg",
+      "alt": "Portfolio Scoreboard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/16-api-docs.jpeg",
+      "alt": "API Docs",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/17-api-query-output.jpeg",
+      "alt": "API Query Output",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/autonomous-esg-graphrag/18-company-profile.jpeg",
+      "alt": "Company Profile",
+      "kind": "output"
+    }
+  ],
+  "log-intelligence-incident-response": [
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/01-project-overview.jpeg",
+      "alt": "Platform Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/02-setup-env-overview.jpeg",
+      "alt": "Setup Env Overview",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/03-terminal-pipeline-run.jpeg",
+      "alt": "Terminal Pipeline Run",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/04-high-level-architecture.jpeg",
+      "alt": "High-Level Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/05-data-flow.jpeg",
+      "alt": "Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/06-drain3-parsing.jpeg",
+      "alt": "Drain3 Parsing",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/07-lstm-anomaly-chart.jpeg",
+      "alt": "LSTM Anomaly Chart",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/08-anomaly-timeline.jpeg",
+      "alt": "Anomaly Timeline",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/09-runbook-rag.jpeg",
+      "alt": "Runbook RAG",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/10-incident-agent-workflow.jpeg",
+      "alt": "Incident Agent Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/11-incident-ticket.jpeg",
+      "alt": "Incident Ticket",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/12-cloud-architecture.jpeg",
+      "alt": "Cloud Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/13-mlops-architecture.jpeg",
+      "alt": "MLOps Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/log-intelligence-incident-response/14-grafana-dashboard.jpeg",
+      "alt": "Grafana Dashboard",
+      "kind": "output"
+    }
+  ],
+  "executive-revenue-intelligence": [
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/01-project-overview.jpeg",
+      "alt": "End-to-end Platform Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/02-high-level-architecture.jpeg",
+      "alt": "High-Level Architecture Diagram",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/03-elt-ingestion.jpeg",
+      "alt": "ELT Ingestion with Airbyte",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/04-dbt-lineage.jpeg",
+      "alt": "dbt Lineage",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/05-semantic-layer.jpeg",
+      "alt": "Semantic Layer",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/06-cohort-ltv-chart.jpeg",
+      "alt": "Cohort LTV Chart",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/07-kpi-scorecard.jpeg",
+      "alt": "KPI Scorecard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/08-tableau-dashboard.jpeg",
+      "alt": "Tableau Dashboard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/09-powerbi-dashboard.jpeg",
+      "alt": "Power BI Dashboard",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/10-looker-studio.jpeg",
+      "alt": "Looker Studio",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/11-nl-to-sql-workflow.jpeg",
+      "alt": "NL-to-SQL Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/12-nl-query-demo.jpeg",
+      "alt": "NL Query Demo",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/13-metric-search-demo.jpeg",
+      "alt": "Metric Search Demo",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/14-anomaly-architecture.jpeg",
+      "alt": "Anomaly Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/15-anomaly-commentary.jpeg",
+      "alt": "Anomaly Commentary",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/16-fastapi-swagger.jpeg",
+      "alt": "Fastapi Swagger",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/17-test-results.jpeg",
+      "alt": "Test Results",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/18-cicd-workflow.jpeg",
+      "alt": "CI/CD Workflow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/executive-revenue-intelligence/19-data-flow.jpeg",
+      "alt": "Data Flow Overview",
+      "kind": "architecture"
+    }
+  ],
+  "legal-contract-intelligence-kg": [
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/01-project-overview.png",
+      "alt": "Platform Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/02-demo-terminal.png",
+      "alt": "Demo Terminal",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/03-architecture.png",
+      "alt": "Architecture",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/04-data-flow.png",
+      "alt": "Contract Data Flow",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/05-ingestion-nlp-pipeline.png",
+      "alt": "Ingestion and NLP Pipeline",
+      "kind": "architecture"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/06-risk-heatmap.png",
+      "alt": "Risk Heatmap",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/07-cuad-benchmark.png",
+      "alt": "CUAD Benchmark",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/08-knowledge-graph.png",
+      "alt": "Legal Knowledge Graph",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/09-rag-graphrag.png",
+      "alt": "RAG and GraphRAG",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/10-negotiation-agent.png",
+      "alt": "Negotiation Agent",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/11-monetary-exposure.png",
+      "alt": "Monetary Exposure",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/12-api-docs.png",
+      "alt": "API Docs",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/13-cloud-connectivity.png",
+      "alt": "Cloud Connectivity",
+      "kind": "output"
+    },
+    {
+      "src": "/assets/projects/legal-contract-intelligence-kg/14-deployment-cicd.png",
+      "alt": "Deployment and CI/CD",
+      "kind": "output"
+    }
+  ]
+}

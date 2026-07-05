@@ -1,0 +1,374 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   ROHIT.N — Professional Portfolio Design System (Light)
+   Warm-white base, deep-navy text, professional blue accent.
+   Corporate, premium, recruiter-friendly. 80% content / 20% motion.
+   ============================================================ */
+
+@theme {
+  /* Surfaces */
+  --color-page: #f7f8fb;        /* warm white page (renamed from --color-base:
+                                   `base` collided with the text-base font-size
+                                   utility, turning text-base into a color). */
+  --color-void: #ffffff;        /* pure white (inputs, elevated) */
+  --color-graphite: #ffffff;    /* card surface */
+  --color-panel: #ffffff;
+  --color-panel-2: #f1f4f9;
+  --color-edge: #e3e8f0;        /* light border */
+  --color-edge-soft: #eef1f6;
+  --color-navy: #0f1c30;        /* dark contrast element (nav) */
+  --color-navy-soft: #1b2c45;
+
+  /* Primary accent — professional blue */
+  --color-accent: #1366c9;
+  --color-accent-soft: #4a92dd;
+  --color-accent-deep: #0b4f9e;
+  --color-accent-tint: #eaf2fc;
+
+  /* Restrained amber — grants & important recognition */
+  --color-amber: #b45309;
+  --color-amber-soft: #d97706;
+  --color-amber-deep: #92400e;
+  --color-amber-tint: #fdf4e7;
+
+  /* Restrained green — sustainability / verified */
+  --color-emerald: #15803d;
+  --color-emerald-soft: #16a34a;
+  --color-emerald-tint: #eaf6ee;
+
+  /* Signals */
+  --color-violet: #6d28d9;
+  --color-rose: #dc2626;
+
+  /* Text */
+  --color-ink: #111c2f;       /* primary — deep navy/near-black */
+  --color-ink-soft: #33415a;  /* secondary — slate */
+  --color-muted: #5a6678;     /* muted — professional slate grey */
+  --color-dim: #8a93a3;       /* faint labels */
+  --color-icon: #475569;      /* default icon foreground */
+
+  /* Interactive tokens */
+  --color-card: #ffffff;
+  --color-card-border: #e3e8f0;
+  --color-hover: #eef3fa;
+  --color-focus: #1366c9;
+  --color-destructive: #dc2626;
+
+  /* Typography */
+  --font-display: 'Sora', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-tech: 'Sora', system-ui, sans-serif;
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+
+  /* Professional shadows */
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 10px 28px -14px rgba(16, 24, 40, 0.12);
+  --shadow-card-lg: 0 1px 2px rgba(16, 24, 40, 0.05), 0 24px 48px -20px rgba(16, 24, 40, 0.18);
+  --shadow-glass: var(--shadow-card);
+
+  --breakpoint-xs: 26rem;
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  * {
+    border-color: var(--color-edge);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 22%, transparent);
+    color: var(--color-ink);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  /* Interaction affordances — cursor on every clickable control. */
+  button:not(:disabled),
+  [role='button'],
+  a[href],
+  label[for],
+  summary,
+  select {
+    cursor: pointer;
+  }
+  button:disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-page);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c5cdda;
+    border-radius: 999px;
+    border: 3px solid var(--color-page);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #aab4c4;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  canvas {
+    display: block;
+    touch-action: pan-y;
+  }
+}
+
+/* ---------- Surface language ---------- */
+@layer components {
+  /* Clean professional card. */
+  .card {
+    background: var(--color-card);
+    border: 1px solid var(--color-card-border);
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Legacy alias — many components use .glass; keep it as a clean card. */
+  .glass {
+    background: var(--color-card);
+    border: 1px solid var(--color-card-border);
+    box-shadow: var(--shadow-card);
+  }
+  .glass-soft {
+    background: #fbfcfe;
+    border: 1px solid var(--color-edge-soft);
+  }
+  .hairline {
+    border: 1px solid var(--color-edge);
+  }
+
+  /* Centralized, always-visible control surfaces. */
+  .icon-control {
+    display: inline-grid;
+    place-items: center;
+    color: var(--color-icon);
+    background: #fff;
+    border: 1px solid var(--color-edge);
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .icon-control:hover {
+    color: var(--color-accent);
+    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+    box-shadow: var(--shadow-card);
+  }
+  .icon-control:focus-visible {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+
+  .pill-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--color-ink-soft);
+    background: #fff;
+    border: 1px solid var(--color-edge);
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .pill-control:hover {
+    color: var(--color-accent);
+    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+    background: var(--color-accent-tint);
+  }
+  .pill-control:focus-visible {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+
+  /* Restrained hover lift for interactive cards (no layout shift). */
+  .interactive {
+    transition: transform 0.3s var(--ease-cinematic), border-color 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+  }
+  @media (hover: hover) {
+    .interactive:hover {
+      transform: translateY(-3px);
+      border-color: color-mix(in srgb, var(--color-accent) 35%, var(--color-edge));
+      box-shadow: var(--shadow-card-lg);
+    }
+  }
+  .interactive:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--color-accent);
+  }
+
+  /* Section eyebrow / labels — readable, restrained (slightly enlarged for visibility). */
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  .data-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  .bg-grid {
+    background-image: linear-gradient(color-mix(in srgb, var(--color-ink) 5%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--color-ink) 5%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+  .bg-grid-fine {
+    background-image: linear-gradient(color-mix(in srgb, var(--color-ink) 4%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--color-ink) 4%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  .accent-rule {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-accent) 45%, transparent), transparent);
+  }
+  .rule-soft {
+    height: 1px;
+    background: var(--color-edge);
+  }
+
+  /* Editorial display heading. */
+  .display-hero {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+
+  /* Glow helpers neutralised for the professional theme. */
+  .text-glow { text-shadow: none; }
+  .text-amber-glow { text-shadow: none; }
+
+  /* Justified long-form body copy (section descriptions, abstracts, achievement
+     and project summaries, experience/extracurricular paragraphs). Hyphenation +
+     inter-word justification keep word spacing even instead of stretched. On very
+     small phone widths the measure is too short for clean justification, so we
+     fall back to left alignment — readability first. */
+  .body-justify {
+    text-align: justify;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+  @media (max-width: 30rem) {
+    .body-justify {
+      text-align: left;
+      -webkit-hyphens: manual;
+      hyphens: manual;
+    }
+  }
+}
+
+/* ---------- Utilities ---------- */
+@utility mask-fade-y {
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+}
+@utility mask-fade-edges {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+/* Gentle reveal helper. */
+@keyframes flow-dash {
+  to { stroke-dashoffset: -1000; }
+}
+.animate-flow-dash { animation: flow-dash 18s linear infinite; }
+
+@keyframes soft-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+.animate-soft-pulse { animation: soft-pulse 2.6s ease-in-out infinite; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.route-fade {
+  animation: route-fade-in 0.5s var(--ease-cinematic) both;
+}
+@keyframes route-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+html[data-reduced-motion='true'] *,
+html[data-reduced-motion='true'] *::before,
+html[data-reduced-motion='true'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}

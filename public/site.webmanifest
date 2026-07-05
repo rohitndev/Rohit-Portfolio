@@ -1,0 +1,13 @@
+{
+  "name": "ROHIT.N — Intelligent Systems Portfolio",
+  "short_name": "ROHIT.N",
+  "description": "AI Engineer · Data Scientist · Data Engineer · Cloud & MLOps Practitioner.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070a",
+  "theme_color": "#05070a",
+  "icons": [
+    { "src": "/assets/favicon.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

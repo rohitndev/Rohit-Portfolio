@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1018"/>
+      <stop offset="1" stop-color="#05070a"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38e6ff"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="30%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#22d3ee" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- neural rings -->
+  <g transform="translate(900 250)" fill="none" stroke="#22d3ee" stroke-opacity="0.4">
+    <circle r="150" stroke-opacity="0.18"/>
+    <circle r="110" stroke-opacity="0.3"/>
+    <circle r="70" stroke-opacity="0.5"/>
+    <circle r="14" fill="#22d3ee" stroke="none"/>
+  </g>
+
+  <text x="80" y="250" font-family="'Space Grotesk',Arial,sans-serif" font-size="92" font-weight="700" fill="#eef4f8">ROHIT<tspan fill="#22d3ee">.N</tspan></text>
+  <g font-family="'JetBrains Mono',monospace">
+    <text x="84" y="300" font-size="22" letter-spacing="8" fill="#67e8f9">INTELLIGENT SYSTEMS</text>
+    <text x="84" y="360" font-size="26" fill="#c3cedb">AI Engineer · Data Scientist · Data Engineer</text>
+    <text x="84" y="398" font-size="26" fill="#c3cedb">Cloud &amp; MLOps Practitioner</text>
+  </g>
+  <rect x="84" y="440" width="520" height="2" fill="url(#acc)"/>
+  <text x="84" y="490" font-family="'Inter',Arial,sans-serif" font-size="24" fill="#8b9bad">Scalable AI, analytics and data platforms for real-world business transformation.</text>
+</svg>
